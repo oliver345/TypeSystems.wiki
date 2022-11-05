@@ -14,3 +14,6 @@ SKI Nat <-> számok
 Insertion sort felbontása 
 shallow insertion sort impl
 ListItemek eltávolítása ==> Cons
+
+
+Fix Improve parser #14 issue
