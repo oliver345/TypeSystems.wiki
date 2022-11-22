@@ -1,11 +1,3 @@
-Application Rec + RecList
-.apply() ?
-
-
-definition values preterm evaluated vs string or both
-parentheses are not visible
-
-
 REPL fájl betöltés
 
 Insertion sort felbontása 
