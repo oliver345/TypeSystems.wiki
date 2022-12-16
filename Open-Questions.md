@@ -7,3 +7,5 @@ shallow insertion sort impl
 * LE 25 30 ==> True
 * LE 35 25 ==> False
 * LE 25 35 ==> ...
+
+[TypeSystemStats.xlsx](https://github.com/oliver345/TypeSystems/files/10249120/TypeSystemStats.xlsx)
