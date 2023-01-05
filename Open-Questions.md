@@ -1,5 +1,3 @@
-REPL fájl betöltés
-
 Insertion sort felbontása 
 shallow insertion sort impl
 
