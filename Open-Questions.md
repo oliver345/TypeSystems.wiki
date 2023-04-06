@@ -14,7 +14,7 @@ compare performance: shallow <-> deep  , e.g. on LE
 ---------
 Konz:
 
-B = ((S (K S)) K)
+`B = ((S (K S)) K)
 C = ((S ((S (K ((S (K S)) K))) S)) (K K))
 add = ((((S ((S (K ((S (K S)) K))) S)) (K K)) Rec) (K Succ))
 mul = ((((S (K S)) K) (Rec ZERO)) ((((S (K S)) K) K) ((((S ((S (K ((S (K S)) K))) S)) (K K)) Rec) (K Succ))))
@@ -28,4 +28,4 @@ Definition stored:
 iter = C (B B Rec) K
 le=iter (K True) (case False)
 Definition stored:
-le = iter (K True) (case False)
+le = iter (K True) (case False)`
