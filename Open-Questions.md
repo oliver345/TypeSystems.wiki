@@ -20,7 +20,10 @@ Konz:
 * mul = ((((S (K S)) K) (Rec ZERO)) ((((S (K S)) K) K) ((((S ((S (K ((S (K S)) K))) S)) (K K)) Rec) (K Succ))))
 * fac = ((Rec (Succ ZERO)) ((((S (K S)) K) ((((S (K S)) K) (Rec ZERO)) ((((S (K S)) K) K) ((((S ((S (K ((S (K S)) K))) S)) (K K)) Rec) (K Succ))))) Succ))
 
-case=C (B B Rec) (B K)
+* case=C (B B Rec) (B K)
+* iter=C (B B Rec) K
+* le=iter (K True) (case False)
+
 Definition stored:
 case = C (B B Rec) (B K)
 iter=C (B B Rec) K
