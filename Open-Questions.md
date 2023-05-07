@@ -23,12 +23,3 @@ Konz:
 * case=C (B B Rec) (B K)
 * iter=C (B B Rec) K
 * le=iter (K True) (case False)
-
-Definition stored:
-case = C (B B Rec) (B K)
-iter=C (B B Rec) K
-Definition stored:
-iter = C (B B Rec) K
-le=iter (K True) (case False)
-Definition stored:
-le = iter (K True) (case False)
