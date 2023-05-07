@@ -14,11 +14,11 @@ compare performance: shallow <-> deep  , e.g. on LE
 ...........
 Konz:
 
-B = ((S (K S)) K)
-C = ((S ((S (K ((S (K S)) K))) S)) (K K))
-add = ((((S ((S (K ((S (K S)) K))) S)) (K K)) Rec) (K Succ))
-mul = ((((S (K S)) K) (Rec ZERO)) ((((S (K S)) K) K) ((((S ((S (K ((S (K S)) K))) S)) (K K)) Rec) (K Succ))))
-fac = ((Rec (Succ ZERO)) ((((S (K S)) K) ((((S (K S)) K) (Rec ZERO)) ((((S (K S)) K) K) ((((S ((S (K ((S (K S)) K))) S)) (K K)) Rec) (K Succ))))) Succ))
+* B = ((S (K S)) K)
+* C = ((S ((S (K ((S (K S)) K))) S)) (K K))
+* add = ((((S ((S (K ((S (K S)) K))) S)) (K K)) Rec) (K Succ))
+* mul = ((((S (K S)) K) (Rec ZERO)) ((((S (K S)) K) K) ((((S ((S (K ((S (K S)) K))) S)) (K K)) Rec) (K Succ))))
+* fac = ((Rec (Succ ZERO)) ((((S (K S)) K) ((((S (K S)) K) (Rec ZERO)) ((((S (K S)) K) K) ((((S ((S (K ((S (K S)) K))) S)) (K K)) Rec) (K Succ))))) Succ))
 
 case=C (B B Rec) (B K)
 Definition stored:
